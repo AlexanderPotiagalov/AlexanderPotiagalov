@@ -251,57 +251,37 @@ graph TD
 </details>
 
 <!-- GitHub Stats Section -->
-<!-- GITHUB STATISTICS: Visual analytics with enhanced design -->
-<h2><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35">GitHub Analytics </h2>
+<h2>📊 GitHub Analytics</h2>
 
 <p align="center">
   <em>A visual representation of my GitHub activity and contributions</em>
 </p>
 
 <p align="center">
-<img width="40%" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlexanderPotiagalov&theme=moltack"  />
- <img width="40%" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AlexanderPotiagalov&theme=moltack"  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlexanderPotiagalov&theme=tokyonight"
+    alt="Repositories by Language"
+    width="40%"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AlexanderPotiagalov&theme=tokyonight"
+    alt="Most Committed Languages"
+    width="40%"
+  />
 </p>
 
-<div align="center">
-  <picture>
-    <source 
-      srcset="https://github-readme-stats.vercel.app/api?username=AlexanderPotiagalov&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDAE&icon_color=38BDAE&text_color=FFFFFF"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-stats.vercel.app/api?username=AlexanderPotiagalov&show_icons=true&theme=buefy&hide_border=true"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github-readme-stats.vercel.app/api?username=AlexanderPotiagalov&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="40%" />
-  </picture>
-  
-  <picture>
-    <source 
-      srcset="https://streak-stats.demolab.com/?user=AlexanderPotiagalov&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDAE&fire=38BDAE&currStreakLabel=38BDAE"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://streak-stats.demolab.com/?user=AlexanderPotiagalov&theme=buefy&hide_border=true"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://streak-stats.demolab.com/?user=AlexanderPotiagalov&theme=tokyonight&hide_border=true&background=0D1117" width="40%" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source 
-      srcset="https://github-readme-activity-graph.vercel.app/graph?username=AlexanderPotiagalov&bg_color=0D1117&color=38BDAE&line=2563EB&point=FFFFFF&area=true&hide_border=true"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-activity-graph.vercel.app/graph?username=AlexanderPotiagalov&bg_color=FFFFFF&color=118D9C&line=4C71F2&point=118D9C&area=true&hide_border=true"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlexanderPotiagalov&bg_color=0D1117&color=38BDAE&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="95%" />
-  </picture>
-</div>
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AlexanderPotiagalov&theme=tokyonight"
+    alt="GitHub Statistics"
+    width="40%"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AlexanderPotiagalov&theme=tokyonight&utcOffset=-8"
+    alt="Commits by Time of Day"
+    width="40%"
+  />
+</p>
 
 <!-- CONNECT WITH ME: Interactive call-to-action -->
 <h2 align="center">🤝 Let's Connect</h2>
