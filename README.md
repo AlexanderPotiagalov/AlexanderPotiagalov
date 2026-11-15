@@ -47,11 +47,10 @@
 <summary><b>Languages</b></summary>
 <br>
 <div align="center">
-
 <table>
   <tr>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="65" height="65"/>
       <br>Python
     </td>
     <td align="center" width="96">
@@ -59,15 +58,15 @@
       <br>TypeScript
     </td>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="65" height="65"/>
       <br>C++
     </td>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="65" height="65"/>
       <br>JavaScript
     </td>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="65" height="65">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="SQL" width="65" height="65"/>
       <br>SQL
     </td>
     <td align="center" width="96">
@@ -84,7 +83,6 @@
     </td>
   </tr>
 </table>
-
 </div>
 </details>
 
@@ -92,11 +90,10 @@
 <summary><b>Frameworks & Libraries</b></summary>
 <br>
 <div align="center">
-
 <table>
   <tr>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="65" height="65"/>
       <br>React
     </td>
     <td align="center" width="96">
@@ -129,7 +126,6 @@
     </td>
   </tr>
 </table>
-
 </div>
 </details>
 
@@ -137,7 +133,6 @@
 <summary><b>Machine Learning & AI</b></summary>
 <br>
 <div align="center">
-
 <table>
   <tr>
     <td align="center" width="96">
@@ -174,7 +169,6 @@
     </td>
   </tr>
 </table>
-
 </div>
 </details>
 
@@ -182,15 +176,14 @@
 <summary><b>Tools & DevOps</b></summary>
 <br>
 <div align="center">
-
 <table>
   <tr>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65">
+      <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="65" height="65"/>
       <br>GitHub
     </td>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="65" height="65"/>
       <br>Docker
     </td>
     <td align="center" width="96">
@@ -214,12 +207,11 @@
       <br>Figma
     </td>
     <td align="center" width="96">
-      <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure" width="65" height="65"/>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="65" height="65"/>
       <br>Azure
     </td>
   </tr>
 </table>
-
 </div>
 </details>
 
