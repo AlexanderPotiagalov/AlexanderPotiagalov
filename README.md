@@ -92,6 +92,26 @@
 <table>
   <tr>
     <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="65" height="65"/>
+      <br>FastAPI
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="65" height="65"/>
+      <br>Flask
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.simpleicons.org/pydantic/E92063" alt="Pydantic" width="65" height="65"/>
+      <br>Pydantic
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="65" height="65"/>
+      <br>NumPy
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="65" height="65"/>
+      <br>Pandas
+    </td>
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="65" height="65"/>
       <br>React
     </td>
@@ -102,26 +122,6 @@
     <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="65" height="65"/>
       <br>Node.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" width="65" height="65"/>
-      <br>Express
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="65" height="65"/>
-      <br>FastAPI
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="65" height="65"/>
-      <br>Flask
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="65" height="65"/>
-      <br>Tailwind
-    </td>
-    <td align="center" width="96">
-      <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="Framer Motion" width="65" height="65"/>
-      <br>Framer
     </td>
   </tr>
 </table>
@@ -135,6 +135,22 @@
 <table>
   <tr>
     <td align="center" width="96">
+      <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" alt="LangChain" width="65" height="65"/>
+      <br>LangChain
+    </td>
+    <td align="center" width="96">
+      <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" alt="LangGraph" width="65" height="65"/>
+      <br>LangGraph
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.simpleicons.org/modelcontextprotocol/FFFFFF" alt="MCP" width="65" height="65"/>
+      <br>MCP
+    </td>
+    <td align="center" width="96">
+      <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" width="65" height="65"/>
+      <br>Hugging Face
+    </td>
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="65" height="65"/>
       <br>PyTorch
     </td>
@@ -147,24 +163,8 @@
       <br>Scikit-learn
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="65" height="65"/>
-      <br>NumPy
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="65" height="65"/>
-      <br>Pandas
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="65" height="65"/>
-      <br>Matplotlib
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="65" height="65"/>
-      <br>OpenCV
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="65" height="65"/>
-      <br>Jupyter
+      <img src="https://cdn.simpleicons.org/mlflow/0194E2" alt="MLflow" width="65" height="65"/>
+      <br>MLflow
     </td>
   </tr>
 </table>
